@@ -37,18 +37,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\restoration.wav",
+      "sounds": {
+        "cast": "spells\\restoration.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "RESTORATION.TGR",
         "loopTgr": "",
-        "soundWav": "restoration.wav"
+        "soundWav": "restoration.wav",
+        "castWav": "RESTORATION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -83,18 +101,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\entangle.wav",
+      "sounds": {
+        "cast": "spells\\entangle.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "ENTANGLE.TGR",
         "loopTgr": "ENTANGLE.TGR",
-        "soundWav": "entangle.wav"
+        "soundWav": "entangle.wav",
+        "castWav": "ENTANGLE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -128,18 +164,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\poison_cloud.wav",
+      "sounds": {
+        "cast": "spells\\poison_cloud.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "POISON_CLOUD.TGR",
         "loopTgr": "POISON_CLOUD_FADE.TGR",
-        "soundWav": "poison_cloud.wav"
+        "soundWav": "poison_cloud.wav",
+        "castWav": "POISON_CLOUD.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -174,18 +228,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\unholy_armor.wav",
+      "sounds": {
+        "cast": "spells\\unholy_armor.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "UNHOLY_ARMOR_CAST.TGR",
         "loopTgr": "UNHOLY_ARMOR_LOOP.TGR",
-        "soundWav": "unholy_armor.wav"
+        "soundWav": "unholy_armor.wav",
+        "castWav": "UNHOLY_ARMOR.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -218,18 +290,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\terrify.wav",
+      "sounds": {
+        "cast": "spells\\terrify.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "TERRIFY.TGR",
         "loopTgr": "",
-        "soundWav": "terrify.wav"
+        "soundWav": "terrify.wav",
+        "castWav": "TERRIFY.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -263,18 +353,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\slow.wav",
+      "sounds": {
+        "cast": "spells\\slow.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "SLOW_CAST.TGR",
         "loopTgr": "SLOW_FADE.TGR",
-        "soundWav": "slow.wav"
+        "soundWav": "slow.wav",
+        "castWav": "SLOW.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -306,18 +414,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "SUMMON_WASPS.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -351,18 +477,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\heavens_gift.wav",
+      "sounds": {
+        "cast": "spells\\heavens_gift.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "HEAVENS_GIFT.TGR",
         "loopTgr": "BLESSING_FADE.TGR",
-        "soundWav": "heavens_gift.wav"
+        "soundWav": "heavens_gift.wav",
+        "castWav": "HEAVENS_GIFT.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -397,18 +541,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\poison_sting.wav",
+      "sounds": {
+        "cast": "spells\\poison_sting.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "STING_HIT.TGR",
         "loopTgr": "POISON_FADE.TGR",
-        "soundWav": "poison_sting.wav"
+        "soundWav": "poison_sting.wav",
+        "castWav": "POISON_STING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -440,18 +602,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "ice_breath",
       "leechProjectile": "",
       "sound": "spells\\ice_drake_breath.wav",
+      "sounds": {
+        "cast": "spells\\ice_drake_breath.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "ICE_BREATH.TGR",
         "impactTgr": "",
         "loopTgr": "ICESTORM_FADE.TGR",
-        "soundWav": "ice_drake_breath.wav"
+        "soundWav": "ice_drake_breath.wav",
+        "castWav": "ICE_DRAKE_BREATH.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -485,18 +665,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\haste.wav",
+      "sounds": {
+        "cast": "spells\\haste.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "HASTE_CAST.TGR",
         "loopTgr": "HASTE_FADE.TGR",
-        "soundWav": "haste.wav"
+        "soundWav": "haste.wav",
+        "castWav": "HASTE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -531,18 +729,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\armor_of_light.wav",
+      "sounds": {
+        "cast": "spells\\armor_of_light.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "ARMOR_BACK.TGR",
         "loopTgr": "ARMOR_FADE.TGR",
-        "soundWav": "armor_of_light.wav"
+        "soundWav": "armor_of_light.wav",
+        "castWav": "ARMOR_OF_LIGHT.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -576,18 +792,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\ahrimans_blessing.wav",
+      "sounds": {
+        "cast": "spells\\ahrimans_blessing.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "GIFT.TGR",
         "loopTgr": "GIFT_FLOOR.TGR",
-        "soundWav": "ahrimans_blessing.wav"
+        "soundWav": "ahrimans_blessing.wav",
+        "castWav": "AHRIMANS_BLESSING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -621,18 +855,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\invigorate.wav",
+      "sounds": {
+        "cast": "spells\\invigorate.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "INVIGORATE.TGR",
         "loopTgr": "INVIGLOOP.TGR",
-        "soundWav": "invigorate.wav"
+        "soundWav": "invigorate.wav",
+        "castWav": "INVIGORATE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -666,18 +918,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\ahrimans_blessing.wav",
+      "sounds": {
+        "cast": "spells\\ahrimans_blessing.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "GIFT.TGR",
         "loopTgr": "SHADBLESSLOOP.TGR",
-        "soundWav": "ahrimans_blessing.wav"
+        "soundWav": "ahrimans_blessing.wav",
+        "castWav": "AHRIMANS_BLESSING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -711,18 +981,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\spectral_form.wav",
+      "sounds": {
+        "cast": "spells\\spectral_form.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "SPECTRAL_FORM.TGR",
         "loopTgr": "SPECTRAL_FADE.TGR",
-        "soundWav": "spectral_form.wav"
+        "soundWav": "spectral_form.wav",
+        "castWav": "SPECTRAL_FORM.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -756,18 +1044,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\shadows_hunter.wav",
+      "sounds": {
+        "cast": "spells\\shadows_hunter.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "SHADOWBLESSING.TGR",
         "loopTgr": "GIFT_FLOOR.TGR",
-        "soundWav": "shadows_hunter.wav"
+        "soundWav": "shadows_hunter.wav",
+        "castWav": "SHADOWS_HUNTER.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -799,18 +1105,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "meteor2",
       "leechProjectile": "",
       "sound": "spells\\fireball_cast.wav",
+      "sounds": {
+        "cast": "spells\\fireball_cast.wav",
+        "impact": "spells\\meteor.wav",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "FIREBALL_GATHER.TGR",
         "projectileTgr": "METEOR2.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "fireball_cast.wav"
+        "soundWav": "fireball_cast.wav",
+        "castWav": "FIREBALL_CAST.WAV",
+        "impactWav": "METEOR.WAV",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": true,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -840,18 +1164,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "chain_lightning",
       "leechProjectile": "",
       "sound": "spells\\chain_lightning.wav",
+      "sounds": {
+        "cast": "spells\\chain_lightning.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "CHAIN_LIGHTNING.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "chain_lightning.wav"
+        "soundWav": "chain_lightning.wav",
+        "castWav": "CHAIN_LIGHTNING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -883,18 +1225,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "Spirit_Leech",
       "sound": "spells\\spirit_leech.wav",
+      "sounds": {
+        "cast": "spells\\spirit_leech.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPIRIT_LEECH.TGR",
         "impactTgr": "SPIRIT_LEECH_FADE.TGR",
         "loopTgr": "",
-        "soundWav": "spirit_leech.wav"
+        "soundWav": "spirit_leech.wav",
+        "castWav": "SPIRIT_LEECH.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -926,18 +1286,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "SUMMON_WASPS.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -972,18 +1350,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\mass_entangle.wav",
+      "sounds": {
+        "cast": "spells\\mass_entangle.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "ENTANGLE.TGR",
         "loopTgr": "ENTANGLE.TGR",
-        "soundWav": "mass_entangle.wav"
+        "soundWav": "mass_entangle.wav",
+        "castWav": "MASS_ENTANGLE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1015,18 +1411,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\storm_shield.wav",
+      "sounds": {
+        "cast": "spells\\storm_shield.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "",
         "loopTgr": "STORM_SHIELD.TGR",
-        "soundWav": "storm_shield.wav"
+        "soundWav": "storm_shield.wav",
+        "castWav": "STORM_SHIELD.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": false
       }
     },
@@ -1061,18 +1475,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\immolation.wav",
+      "sounds": {
+        "cast": "spells\\immolation.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "IMMOLATION.TGR",
         "loopTgr": "IMMOLATION_LOOP.TGR",
-        "soundWav": "immolation.wav"
+        "soundWav": "immolation.wav",
+        "castWav": "IMMOLATION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1107,18 +1539,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\ice_shield.wav",
+      "sounds": {
+        "cast": "spells\\ice_shield.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "ICE SHIELD.TGR",
         "loopTgr": "ICE_SHIELD_FRONT.TGR",
-        "soundWav": "ice_shield.wav"
+        "soundWav": "ice_shield.wav",
+        "castWav": "ICE_SHIELD.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1150,18 +1600,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1193,18 +1661,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "golden_flash",
       "leechProjectile": "",
       "sound": "spells\\shower_of_light.wav",
+      "sounds": {
+        "cast": "spells\\shower_of_light.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "GOLDEN_FLASH.TGR",
         "impactTgr": "INVIGORATE.TGR",
         "loopTgr": "",
-        "soundWav": "shower_of_light.wav"
+        "soundWav": "shower_of_light.wav",
+        "castWav": "SHOWER_OF_LIGHT.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1236,18 +1722,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "golden_flash",
       "leechProjectile": "",
       "sound": "spells\\light_of_heaven.wav",
+      "sounds": {
+        "cast": "spells\\light_of_heaven.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "GOLDEN_FLASH.TGR",
         "impactTgr": "INVIGORATE.TGR",
         "loopTgr": "",
-        "soundWav": "light_of_heaven.wav"
+        "soundWav": "light_of_heaven.wav",
+        "castWav": "LIGHT_OF_HEAVEN.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1283,18 +1787,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "heavens_stun",
       "leechProjectile": "",
       "sound": "spells\\heavens_grip.wav",
+      "sounds": {
+        "cast": "spells\\heavens_grip.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "ARMOR_FRONT.TGR",
         "projectileTgr": "HEAVENS_STUN.TGR",
         "impactTgr": "ICECAST.TGR",
         "loopTgr": "CAGE_FADE.TGR",
-        "soundWav": "heavens_grip.wav"
+        "soundWav": "heavens_grip.wav",
+        "castWav": "HEAVENS_GRIP.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1330,18 +1852,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "heavens_cage",
       "leechProjectile": "",
       "sound": "spells\\heavens_cage.wav",
+      "sounds": {
+        "cast": "spells\\heavens_cage.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "ARMOR_FRONT.TGR",
         "projectileTgr": "HEAVENS_CAGE.TGR",
         "impactTgr": "ICECAST.TGR",
         "loopTgr": "CAGE_FADE.TGR",
-        "soundWav": "heavens_cage.wav"
+        "soundWav": "heavens_cage.wav",
+        "castWav": "HEAVENS_CAGE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1371,18 +1911,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "arrow",
       "leechProjectile": "",
       "sound": "spells\\hail_of_arrows.wav",
+      "sounds": {
+        "cast": "spells\\hail_of_arrows.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "ARROW.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "hail_of_arrows.wav"
+        "soundWav": "hail_of_arrows.wav",
+        "castWav": "HAIL_OF_ARROWS.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1418,18 +1976,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "pain",
       "leechProjectile": "",
       "sound": "spells\\sea_of_pain.wav",
+      "sounds": {
+        "cast": "spells\\sea_of_pain.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "ARMOR_FRONT.TGR",
         "projectileTgr": "PAIN.TGR",
         "impactTgr": "WASH_PAIN.TGR",
         "loopTgr": "WASH_PAIN_LOOP.TGR",
-        "soundWav": "sea_of_pain.wav"
+        "soundWav": "sea_of_pain.wav",
+        "castWav": "SEA_OF_PAIN.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1465,18 +2041,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "foul_miasma",
       "leechProjectile": "",
       "sound": "spells\\foul_miasma.wav",
+      "sounds": {
+        "cast": "spells\\foul_miasma.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "DARK_IMMOLATION.TGR",
         "projectileTgr": "FOUL_MIASMA.TGR",
         "impactTgr": "SHADOWDEMON_CAST.TGR",
         "loopTgr": "MIASMA_FADE.TGR",
-        "soundWav": "foul_miasma.wav"
+        "soundWav": "foul_miasma.wav",
+        "castWav": "FOUL_MIASMA.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1512,18 +2106,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\shadows_sleep.wav",
+      "sounds": {
+        "cast": "spells\\shadows_sleep.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "DARK_IMMOLATION.TGR",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "UNHOLY_ARMOR_CAST.TGR",
         "loopTgr": "LIGHTNING_FADE.TGR",
-        "soundWav": "shadows_sleep.wav"
+        "soundWav": "shadows_sleep.wav",
+        "castWav": "SHADOWS_SLEEP.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1555,18 +2167,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "poisonspit",
       "leechProjectile": "",
       "sound": "spells\\poison_cast.wav",
+      "sounds": {
+        "cast": "spells\\poison_cast.wav",
+        "impact": "Spells\\poison_hit.wav",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "POISONSPIT.TGR",
         "impactTgr": "POISONHIT.TGR",
         "loopTgr": "",
-        "soundWav": "poison_cast.wav"
+        "soundWav": "poison_cast.wav",
+        "castWav": "POISON_CAST.WAV",
+        "impactWav": "POISON_HIT.WAV",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": true,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1596,18 +2226,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "chain_lightning",
       "leechProjectile": "",
       "sound": "spells\\chain_lightning.wav",
+      "sounds": {
+        "cast": "spells\\chain_lightning.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "CHAIN_LIGHTNING.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "chain_lightning.wav"
+        "soundWav": "chain_lightning.wav",
+        "castWav": "CHAIN_LIGHTNING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1639,18 +2287,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1686,18 +2352,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\ice_storm.wav",
+      "sounds": {
+        "cast": "spells\\ice_storm.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "ICECAST.TGR",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "ICESTORM.TGR",
         "loopTgr": "ICESTORM_FADE.TGR",
-        "soundWav": "ice_storm.wav"
+        "soundWav": "ice_storm.wav",
+        "castWav": "ICE_STORM.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1731,18 +2415,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1777,18 +2479,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\immolation.wav",
+      "sounds": {
+        "cast": "spells\\immolation.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "IMMOLATION.TGR",
         "loopTgr": "IMMOLATION_LOOP.TGR",
-        "soundWav": "immolation.wav"
+        "soundWav": "immolation.wav",
+        "castWav": "IMMOLATION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1822,18 +2542,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\spirit_battle.wav",
+      "sounds": {
+        "cast": "spells\\spirit_battle.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "COURAGE.TGR",
         "loopTgr": "HASTE_FADE.TGR",
-        "soundWav": "spirit_battle.wav"
+        "soundWav": "spirit_battle.wav",
+        "castWav": "SPIRIT_BATTLE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1865,18 +2603,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "fireball",
       "leechProjectile": "",
       "sound": "spells\\fireball_cast.wav",
+      "sounds": {
+        "cast": "spells\\fireball_cast.wav",
+        "impact": "Spells\\fireball_explode.wav",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "FIREBALL_GATHER.TGR",
         "projectileTgr": "FIREBALL.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "fireball_cast.wav"
+        "soundWav": "fireball_cast.wav",
+        "castWav": "FIREBALL_CAST.WAV",
+        "impactWav": "FIREBALL_EXPLODE.WAV",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": true,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1911,18 +2667,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\Mystic_Armor.wav",
+      "sounds": {
+        "cast": "spells\\Mystic_Armor.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "MYSTICSHIELD.TGR",
         "loopTgr": "MYSTIC_SHIELD_LOOPING_BACK.TGR",
-        "soundWav": "Mystic_Armor.wav"
+        "soundWav": "Mystic_Armor.wav",
+        "castWav": "MYSTIC_ARMOR.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1954,18 +2728,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\recovery.wav",
+      "sounds": {
+        "cast": "spells\\recovery.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "RECOVERY.TGR",
         "loopTgr": "",
-        "soundWav": "recovery.wav"
+        "soundWav": "recovery.wav",
+        "castWav": "RECOVERY.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -1999,18 +2791,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\blessing.wav",
+      "sounds": {
+        "cast": "spells\\blessing.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "BLESSING.TGR",
         "loopTgr": "BLESSINGLOOP.TGR",
-        "soundWav": "blessing.wav"
+        "soundWav": "blessing.wav",
+        "castWav": "BLESSING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2044,18 +2854,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\paralyze.wav",
+      "sounds": {
+        "cast": "spells\\paralyze.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "SHADOWBLESSING.TGR",
         "loopTgr": "LIGHTNING_FADE.TGR",
-        "soundWav": "paralyze.wav"
+        "soundWav": "paralyze.wav",
+        "castWav": "PARALYZE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2089,18 +2917,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2132,18 +2978,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\heal.wav",
+      "sounds": {
+        "cast": "spells\\heal.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "HEAL.TGR",
         "loopTgr": "",
-        "soundWav": "heal.wav"
+        "soundWav": "heal.wav",
+        "castWav": "HEAL.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2175,18 +3039,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "Dreadfire",
       "leechProjectile": "",
       "sound": "spells\\fireball_cast.wav",
+      "sounds": {
+        "cast": "spells\\fireball_cast.wav",
+        "impact": "Spells\\fireball_explode.wav",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "DARKFIRE_GATHER.TGR",
         "projectileTgr": "DREADFIRE.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "fireball_cast.wav"
+        "soundWav": "fireball_cast.wav",
+        "castWav": "FIREBALL_CAST.WAV",
+        "impactWav": "FIREBALL_EXPLODE.WAV",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": true,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2218,18 +3100,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\earth_burst.wav",
+      "sounds": {
+        "cast": "spells\\earth_burst.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "RED_EARTHBURST.TGR",
         "loopTgr": "",
-        "soundWav": "earth_burst.wav"
+        "soundWav": "earth_burst.wav",
+        "castWav": "EARTH_BURST.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2263,18 +3163,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\banish_shadow.wav",
+      "sounds": {
+        "cast": "spells\\banish_shadow.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "BANISHCAST.TGR",
         "projectileTgr": "",
         "impactTgr": "BANISH_SHADOW.TGR",
         "loopTgr": "",
-        "soundWav": "banish_shadow.wav"
+        "soundWav": "banish_shadow.wav",
+        "castWav": "BANISH_SHADOW.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2308,18 +3226,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\courage.wav",
+      "sounds": {
+        "cast": "spells\\courage.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "COURAGE.TGR",
         "loopTgr": "BLESSINGLOOP.TGR",
-        "soundWav": "courage.wav"
+        "soundWav": "courage.wav",
+        "castWav": "COURAGE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2353,18 +3289,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\Mystic_Armor.wav",
+      "sounds": {
+        "cast": "spells\\Mystic_Armor.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "MYSTICARMORCAST.TGR",
         "loopTgr": "MYSTICARMOR.TGR",
-        "soundWav": "Mystic_Armor.wav"
+        "soundWav": "Mystic_Armor.wav",
+        "castWav": "MYSTIC_ARMOR.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2396,18 +3350,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "catapult_shot",
       "sound": "spells\\life_leech.wav",
+      "sounds": {
+        "cast": "spells\\life_leech.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "CATAPULT_SHOT.TGR",
         "impactTgr": "LIFELEECH_FADE.TGR",
         "loopTgr": "",
-        "soundWav": "life_leech.wav"
+        "soundWav": "life_leech.wav",
+        "castWav": "LIFE_LEECH.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2439,18 +3411,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\storm_shield.wav",
+      "sounds": {
+        "cast": "spells\\storm_shield.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "",
         "loopTgr": "STORM_SHIELD.TGR",
-        "soundWav": "storm_shield.wav"
+        "soundWav": "storm_shield.wav",
+        "castWav": "STORM_SHIELD.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": false
       }
     },
@@ -2485,18 +3475,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\immolation.wav",
+      "sounds": {
+        "cast": "spells\\immolation.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "IMMOLATION.TGR",
         "loopTgr": "IMMOLATION_LOOP.TGR",
-        "soundWav": "immolation.wav"
+        "soundWav": "immolation.wav",
+        "castWav": "IMMOLATION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2530,18 +3538,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2575,18 +3601,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2620,18 +3664,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\paralyze.wav",
+      "sounds": {
+        "cast": "spells\\paralyze.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "SHADOWBLESSING.TGR",
         "loopTgr": "LIGHTNING_FADE.TGR",
-        "soundWav": "paralyze.wav"
+        "soundWav": "paralyze.wav",
+        "castWav": "PARALYZE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2665,18 +3727,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\protection.wav",
+      "sounds": {
+        "cast": "spells\\protection.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "PROTECTION.TGR",
         "loopTgr": "PROTECTION_FADE.TGR",
-        "soundWav": "protection.wav"
+        "soundWav": "protection.wav",
+        "castWav": "PROTECTION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2710,18 +3790,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\cloud_of_fear.wav",
+      "sounds": {
+        "cast": "spells\\cloud_of_fear.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "CLOUD_OF_FEAR.TGR",
         "loopTgr": "LETHARGY_FADE.TGR",
-        "soundWav": "cloud_of_fear.wav"
+        "soundWav": "cloud_of_fear.wav",
+        "castWav": "CLOUD_OF_FEAR.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2754,18 +3852,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "web",
       "leechProjectile": "",
       "sound": "spells\\web_cast.wav",
+      "sounds": {
+        "cast": "spells\\web_cast.wav",
+        "impact": "Spells\\web_hit.wav",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "WEB.TGR",
         "impactTgr": "",
         "loopTgr": "WEB.TGR",
-        "soundWav": "web_cast.wav"
+        "soundWav": "web_cast.wav",
+        "castWav": "WEB_CAST.WAV",
+        "impactWav": "WEB_HIT.WAV",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": true,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2800,18 +3916,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\lethargy.wav",
+      "sounds": {
+        "cast": "spells\\lethargy.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "LETHARGY.TGR",
         "loopTgr": "LETHARGY_FADE.TGR",
-        "soundWav": "lethargy.wav"
+        "soundWav": "lethargy.wav",
+        "castWav": "LETHARGY.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2845,18 +3979,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2890,18 +4042,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\Mystic_Armor.wav",
+      "sounds": {
+        "cast": "spells\\Mystic_Armor.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "MYSTICSHIELD.TGR",
         "loopTgr": "MYSTIC_BARRIER.TGR",
-        "soundWav": "Mystic_Armor.wav"
+        "soundWav": "Mystic_Armor.wav",
+        "castWav": "MYSTIC_ARMOR.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2936,18 +4106,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\darkfire_immolation.wav",
+      "sounds": {
+        "cast": "spells\\darkfire_immolation.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "DARK_IMMOLATION.TGR",
         "loopTgr": "DARK_IMM_LOOP.TGR",
-        "soundWav": "darkfire_immolation.wav"
+        "soundWav": "darkfire_immolation.wav",
+        "castWav": "DARKFIRE_IMMOLATION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -2981,18 +4169,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\shadow_blessing.wav",
+      "sounds": {
+        "cast": "spells\\shadow_blessing.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "SHADOWBLESSING.TGR",
         "loopTgr": "SHADBLESSLOOP.TGR",
-        "soundWav": "shadow_blessing.wav"
+        "soundWav": "shadow_blessing.wav",
+        "castWav": "SHADOW_BLESSING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3027,18 +4233,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "poisonspit",
       "leechProjectile": "",
       "sound": "spells\\poison_cast.wav",
+      "sounds": {
+        "cast": "spells\\poison_cast.wav",
+        "impact": "Spells\\poison_hit.wav",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "POISONSPIT.TGR",
         "impactTgr": "POISONHIT.TGR",
         "loopTgr": "POISON_FADE.TGR",
-        "soundWav": "poison_cast.wav"
+        "soundWav": "poison_cast.wav",
+        "castWav": "POISON_CAST.WAV",
+        "impactWav": "POISON_HIT.WAV",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": true,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3068,18 +4292,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "lightning",
       "leechProjectile": "",
       "sound": "spells\\lightning.wav",
+      "sounds": {
+        "cast": "spells\\lightning.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "LIGHTNING.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "lightning.wav"
+        "soundWav": "lightning.wav",
+        "castWav": "LIGHTNING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3109,18 +4351,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "dragon_breath",
       "leechProjectile": "",
       "sound": "spells\\fire_drake_breathe.wav",
+      "sounds": {
+        "cast": "spells\\fire_drake_breathe.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "DRAGON_BREATH.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "fire_drake_breathe.wav"
+        "soundWav": "fire_drake_breathe.wav",
+        "castWav": "FIRE_DRAKE_BREATHE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3152,18 +4412,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "catapult_shot",
       "sound": "spells\\life_leech.wav",
+      "sounds": {
+        "cast": "spells\\life_leech.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "CATAPULT_SHOT.TGR",
         "impactTgr": "LIFELEECH.TGR",
         "loopTgr": "",
-        "soundWav": "life_leech.wav"
+        "soundWav": "life_leech.wav",
+        "castWav": "LIFE_LEECH.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3199,18 +4477,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\ice_storm.wav",
+      "sounds": {
+        "cast": "spells\\ice_storm.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "ICECAST.TGR",
         "projectileTgr": "",
         "impactTgr": "ICESTORM.TGR",
         "loopTgr": "ICESTORM_FADE.TGR",
-        "soundWav": "ice_storm.wav"
+        "soundWav": "ice_storm.wav",
+        "castWav": "ICE_STORM.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3244,18 +4540,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3287,18 +4601,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "fireball",
       "leechProjectile": "",
       "sound": "spells\\fireball_cast.wav",
+      "sounds": {
+        "cast": "spells\\fireball_cast.wav",
+        "impact": "Spells\\fireball_explode.wav",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "FIREBALL_GATHER.TGR",
         "projectileTgr": "FIREBALL.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "fireball_cast.wav"
+        "soundWav": "fireball_cast.wav",
+        "castWav": "FIREBALL_CAST.WAV",
+        "impactWav": "FIREBALL_EXPLODE.WAV",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": true,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3332,18 +4664,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\wash_of_pain.wav",
+      "sounds": {
+        "cast": "spells\\wash_of_pain.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "WASH_PAIN.TGR",
         "loopTgr": "WASH_PAIN_LOOP.TGR",
-        "soundWav": "wash_of_pain.wav"
+        "soundWav": "wash_of_pain.wav",
+        "castWav": "WASH_OF_PAIN.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3377,18 +4727,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\vulnerability.wav",
+      "sounds": {
+        "cast": "spells\\vulnerability.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "MAGIC_VULNERABILITY.TGR",
         "loopTgr": "PURPLE_SPARKLE.TGR",
-        "soundWav": "vulnerability.wav"
+        "soundWav": "vulnerability.wav",
+        "castWav": "VULNERABILITY.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3422,18 +4790,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\vulnerability.wav",
+      "sounds": {
+        "cast": "spells\\vulnerability.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "LIFELEECH.TGR",
         "loopTgr": "LETHARGY_FADE.TGR",
-        "soundWav": "vulnerability.wav"
+        "soundWav": "vulnerability.wav",
+        "castWav": "VULNERABILITY.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3467,18 +4853,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\protection.wav",
+      "sounds": {
+        "cast": "spells\\protection.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "MYSTIC_IMMUNITY.TGR",
         "loopTgr": "BLUE_SPARKLE.TGR",
-        "soundWav": "protection.wav"
+        "soundWav": "protection.wav",
+        "castWav": "PROTECTION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3512,18 +4916,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\blessing.wav",
+      "sounds": {
+        "cast": "spells\\blessing.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "HOLY_STRENGTH.TGR",
         "loopTgr": "HOLY_STRENGTH_LOOP.TGR",
-        "soundWav": "blessing.wav"
+        "soundWav": "blessing.wav",
+        "castWav": "BLESSING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3557,18 +4979,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\shadow_blessing.wav",
+      "sounds": {
+        "cast": "spells\\shadow_blessing.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "UNHOLY_STRENGTH.TGR",
         "loopTgr": "UNHOLY_STRENGTH_LOOP.TGR",
-        "soundWav": "shadow_blessing.wav"
+        "soundWav": "shadow_blessing.wav",
+        "castWav": "SHADOW_BLESSING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3603,18 +5043,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\immolation.wav",
+      "sounds": {
+        "cast": "spells\\immolation.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "IMMOLATION.TGR",
         "loopTgr": "IMMOLATION_LOOP.TGR",
-        "soundWav": "immolation.wav"
+        "soundWav": "immolation.wav",
+        "castWav": "IMMOLATION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3646,18 +5104,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "fireball",
       "leechProjectile": "",
       "sound": "spells\\fireball_cast.wav",
+      "sounds": {
+        "cast": "spells\\fireball_cast.wav",
+        "impact": "Spells\\fireball_explode.wav",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "FIREBALL_GATHER.TGR",
         "projectileTgr": "FIREBALL.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "fireball_cast.wav"
+        "soundWav": "fireball_cast.wav",
+        "castWav": "FIREBALL_CAST.WAV",
+        "impactWav": "FIREBALL_EXPLODE.WAV",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": true,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3692,18 +5168,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\ice_shield.wav",
+      "sounds": {
+        "cast": "spells\\ice_shield.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "ICE SHIELD.TGR",
         "loopTgr": "ICE_SHIELD_FRONT.TGR",
-        "soundWav": "ice_shield.wav"
+        "soundWav": "ice_shield.wav",
+        "castWav": "ICE_SHIELD.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3733,18 +5227,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "gold_lightning",
       "leechProjectile": "",
       "sound": "spells\\heavens_bolt.wav",
+      "sounds": {
+        "cast": "spells\\heavens_bolt.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "GOLD_LIGHTNING.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "heavens_bolt.wav"
+        "soundWav": "heavens_bolt.wav",
+        "castWav": "HEAVENS_BOLT.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3778,18 +5290,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\blessing.wav",
+      "sounds": {
+        "cast": "spells\\blessing.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "BLESSING.TGR",
         "loopTgr": "BLESSINGLOOP.TGR",
-        "soundWav": "blessing.wav"
+        "soundWav": "blessing.wav",
+        "castWav": "BLESSING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3821,18 +5351,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\heal.wav",
+      "sounds": {
+        "cast": "spells\\heal.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "HEAL.TGR",
         "loopTgr": "",
-        "soundWav": "heal.wav"
+        "soundWav": "heal.wav",
+        "castWav": "HEAL.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3866,18 +5414,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3913,18 +5479,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\ice_storm.wav",
+      "sounds": {
+        "cast": "spells\\ice_storm.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "ICECAST.TGR",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "ICESTORM.TGR",
         "loopTgr": "ICESTORM_FADE.TGR",
-        "soundWav": "ice_storm.wav"
+        "soundWav": "ice_storm.wav",
+        "castWav": "ICE_STORM.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -3958,18 +5542,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\conflagration.wav",
+      "sounds": {
+        "cast": "spells\\conflagration.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "FIREBALL_GATHER.TGR",
         "projectileTgr": "",
         "impactTgr": "CONFLAGRATION.TGR",
         "loopTgr": "",
-        "soundWav": "conflagration.wav"
+        "soundWav": "conflagration.wav",
+        "castWav": "CONFLAGRATION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4003,18 +5605,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4048,18 +5668,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\blessing.wav",
+      "sounds": {
+        "cast": "spells\\blessing.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "BLESSING.TGR",
         "loopTgr": "BLESSINGLOOP.TGR",
-        "soundWav": "blessing.wav"
+        "soundWav": "blessing.wav",
+        "castWav": "BLESSING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4093,18 +5731,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\protection.wav",
+      "sounds": {
+        "cast": "spells\\protection.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "PROTECTION.TGR",
         "loopTgr": "PROTECTION_LOOP.TGR",
-        "soundWav": "protection.wav"
+        "soundWav": "protection.wav",
+        "castWav": "PROTECTION.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4134,18 +5790,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "dragon_breath",
       "leechProjectile": "",
       "sound": "spells\\young_drake_breathe.wav",
+      "sounds": {
+        "cast": "spells\\young_drake_breathe.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "DRAGON_BREATH.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "young_drake_breathe.wav"
+        "soundWav": "young_drake_breathe.wav",
+        "castWav": "YOUNG_DRAKE_BREATHE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4175,18 +5849,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "drake_lightning",
       "leechProjectile": "",
       "sound": "spells\\lightning.wav",
+      "sounds": {
+        "cast": "spells\\lightning.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "DRAKE_LIGHTNING.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "lightning.wav"
+        "soundWav": "lightning.wav",
+        "castWav": "LIGHTNING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4220,18 +5912,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\spirit_battle.wav",
+      "sounds": {
+        "cast": "spells\\spirit_battle.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "IMMORTAL_FURY.TGR",
         "loopTgr": "IMMORTAL_FURY_FADE.TGR",
-        "soundWav": "spirit_battle.wav"
+        "soundWav": "spirit_battle.wav",
+        "castWav": "SPIRIT_BATTLE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4265,18 +5975,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\courage.wav",
+      "sounds": {
+        "cast": "spells\\courage.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "COURAGE.TGR",
         "loopTgr": "BLESSINGLOOP.TGR",
-        "soundWav": "courage.wav"
+        "soundWav": "courage.wav",
+        "castWav": "COURAGE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4310,18 +6038,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\spirit_battle.wav",
+      "sounds": {
+        "cast": "spells\\spirit_battle.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "SPIRIT_OF_BATTLE.TGR",
         "loopTgr": "SPIRIT_OF_BATTLE_LOOP.TGR",
-        "soundWav": "spirit_battle.wav"
+        "soundWav": "spirit_battle.wav",
+        "castWav": "SPIRIT_BATTLE.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4355,18 +6101,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4396,18 +6160,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "Dreadfire",
       "leechProjectile": "",
       "sound": "spells\\fireball_cast.wav",
+      "sounds": {
+        "cast": "spells\\fireball_cast.wav",
+        "impact": "Spells\\fireball_explode.wav",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "DREADFIRE.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "fireball_cast.wav"
+        "soundWav": "fireball_cast.wav",
+        "castWav": "FIREBALL_CAST.WAV",
+        "impactWav": "FIREBALL_EXPLODE.WAV",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": true,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4441,18 +6223,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4486,18 +6286,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\summon.wav",
+      "sounds": {
+        "cast": "spells\\summon.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "SHADOWDEMON_CAST.TGR",
         "projectileTgr": "",
         "impactTgr": "SUMMON.TGR",
         "loopTgr": "",
-        "soundWav": "summon.wav"
+        "soundWav": "summon.wav",
+        "castWav": "SUMMON.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": true,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4531,18 +6349,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "spell_arrow",
       "leechProjectile": "",
       "sound": "spells\\vulnerability.wav",
+      "sounds": {
+        "cast": "spells\\vulnerability.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "SPELL_ARROW.TGR",
         "impactTgr": "VULNERABILITY.TGR",
         "loopTgr": "RED_SPARKLE.TGR",
-        "soundWav": "vulnerability.wav"
+        "soundWav": "vulnerability.wav",
+        "castWav": "VULNERABILITY.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4574,18 +6410,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\recovery.wav",
+      "sounds": {
+        "cast": "spells\\recovery.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "RECOVERY.TGR",
         "loopTgr": "",
-        "soundWav": "recovery.wav"
+        "soundWav": "recovery.wav",
+        "castWav": "RECOVERY.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4617,18 +6471,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "",
       "leechProjectile": "",
       "sound": "spells\\earthshock.wav",
+      "sounds": {
+        "cast": "spells\\earthshock.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "",
         "impactTgr": "EARTHSHOCK.TGR",
         "loopTgr": "",
-        "soundWav": "earthshock.wav"
+        "soundWav": "earthshock.wav",
+        "castWav": "EARTHSHOCK.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": false,
         "hasImpactEffect": true,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     },
@@ -4658,18 +6530,36 @@ window.SPELLS_PAYLOAD = {
       "projectile": "blue_lightning",
       "leechProjectile": "",
       "sound": "spells\\lightning.wav",
+      "sounds": {
+        "cast": "spells\\lightning.wav",
+        "impact": "",
+        "impactExtras": [],
+        "loop": "",
+        "targetCastFx": "",
+        "casterFx": "",
+        "missingRefs": []
+      },
       "suggested": {
         "casterTgr": "",
         "projectileTgr": "BLUE_LIGHTNING.TGR",
         "impactTgr": "",
         "loopTgr": "",
-        "soundWav": "lightning.wav"
+        "soundWav": "lightning.wav",
+        "castWav": "LIGHTNING.WAV",
+        "impactWav": "",
+        "loopWav": "",
+        "targetCastFxWav": "",
+        "casterFxWav": ""
       },
       "flags": {
         "hasCasterEffect": false,
         "hasProjectile": true,
         "hasImpactEffect": false,
         "hasSound": true,
+        "hasImpactSound": false,
+        "hasLoopSound": false,
+        "hasTargetCastFxSound": false,
+        "hasCasterFxSound": false,
         "complete": true
       }
     }

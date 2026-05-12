@@ -757,9 +757,211 @@ td { overflow-wrap: anywhere; }
 }
 .spells-toolbar select { min-width: 280px; }
 .spells-toolbar .grow { flex: 1 1 0; min-width: 12px; }
+#spellClearCache { background: var(--panel2); }
+#spellClearCache:hover { border-color: var(--warn); color: var(--warn); }
+/* iPhone-style progress pill */
+.spell-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 16px;
+  background: linear-gradient(180deg, #1a2026 0%, #0f1418 100%);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  margin: 6px 0 10px 0;
+  font-size: 12px;
+  color: var(--ink);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset,
+              0 4px 14px rgba(0, 0, 0, 0.35);
+}
+.spell-progress-label {
+  flex: 0 0 auto;
+  font-family: "Consolas", monospace;
+  min-width: 200px;
+  letter-spacing: 0.3px;
+  color: var(--ink);
+}
+.spell-progress-bar {
+  flex: 1 1 auto;
+  height: 10px;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.55) inset,
+              0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+.spell-progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.35) 0%,
+    rgba(114, 182, 255, 0.95) 35%,
+    rgba(92, 194, 124, 0.95) 100%
+  );
+  box-shadow: 0 0 8px rgba(114, 182, 255, 0.55),
+              0 1px 1px rgba(255, 255, 255, 0.30) inset;
+  transition: width 200ms cubic-bezier(.22,.61,.36,1);
+  position: relative;
+  overflow: hidden;
+}
+.spell-progress-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.30) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translateX(-100%);
+  animation: spellShimmer 1.4s linear infinite;
+}
+@keyframes spellShimmer {
+  to { transform: translateX(100%); }
+}
+
+/* Right-click report menu (floats at cursor) */
+.spell-report-menu[hidden],
+.spell-report-modal[hidden] { display: none !important; }
+.spell-report-menu {
+  position: fixed;
+  z-index: 50;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+}
+.spell-report-menu button {
+  background: transparent;
+  border: 0;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 4px;
+  color: var(--ink);
+  font-size: 13px;
+  cursor: pointer;
+}
+.spell-report-menu button:hover {
+  background: var(--panel2);
+  color: var(--accent);
+}
+
+/* Generated-report modal */
+.spell-report-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(0, 0, 0, 0.55);
+  display: grid;
+  place-items: center;
+}
+.spell-report-card {
+  width: min(720px, 92vw);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+.spell-report-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.spell-report-head h3 { margin: 0; font-size: 16px; color: var(--accent); }
+.spell-report-card .muted { color: var(--muted); font-size: 12px; }
+.spell-report-card textarea {
+  width: 100%;
+  background: #0c1014;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: 12px/1.45 "Consolas", monospace;
+  padding: 10px;
+  resize: vertical;
+}
+.spell-report-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.report-close {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.report-close:hover { color: var(--error); border-color: var(--error); }
 .spell-incomplete-tag {
   font-size: 12px;
   color: var(--warn);
+}
+.spells-toolbar-folder { padding: 6px 12px; }
+.spell-required-assets {
+  margin: 6px 0 10px 0;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  font-size: 12px;
+}
+.spell-required-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.spell-required-summary {
+  color: var(--muted);
+  font-family: "Consolas", monospace;
+}
+.spell-required-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 4px 16px;
+  font-family: "Consolas", monospace;
+}
+.spell-required-list li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+.spell-required-list li .glyph {
+  display: inline-block;
+  width: 14px;
+  text-align: center;
+  font-weight: 700;
+}
+.spell-required-list li.ok    { color: var(--ok); }
+.spell-required-list li.ok    .glyph { color: var(--ok); }
+.spell-required-list li.miss  { color: var(--warn); }
+.spell-required-list li.miss  .glyph { color: var(--warn); }
+.spell-required-list li.none  { color: var(--muted); }
+.spell-required-list li .slot-tag {
+  color: var(--muted);
+  font-size: 11px;
+  margin-left: auto;
 }
 .spells-body {
   display: grid;
@@ -950,6 +1152,120 @@ td { overflow-wrap: anywhere; }
   color: var(--muted);
 }
 
+/* ===== Multi-row Sound Chain (cast / impact / loop / FX) ===== */
+.spell-sound-chain {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.spell-sound-chain-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.spell-sound-chain-head h3 {
+  margin: 0;
+  font-size: 14px;
+  color: var(--accent);
+}
+.spell-sound-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.spell-sound-row {
+  display: grid;
+  grid-template-columns: 110px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #0c1014;
+}
+.spell-sound-row.loaded {
+  border-color: var(--ok);
+  background: rgba(92, 194, 124, 0.10);
+  box-shadow: 0 0 0 1px rgba(92, 194, 124, 0.30) inset;
+}
+.spell-sound-row.dropping {
+  border-color: var(--accent);
+  background: rgba(120, 168, 255, 0.10);
+}
+.spell-sound-row .ss-label {
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.spell-sound-row .ss-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+  color: var(--muted);
+  min-width: 0;
+}
+.spell-sound-row .ss-meta .ss-name {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.spell-sound-row .ss-avail {
+  font-weight: 700;
+}
+.spell-sound-row .ss-avail.ok   { color: var(--ok); }
+.spell-sound-row .ss-avail.miss { color: var(--warn); }
+.spell-sound-row .ss-avail.none { color: var(--muted); }
+.spell-sound-row .ss-badge {
+  display: none;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: var(--ok);
+  color: #0b0d10;
+  font-weight: 700;
+  font-size: 10px;
+}
+.spell-sound-row.loaded .ss-badge { display: inline-block; }
+.spell-sound-row .ss-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.spell-sound-row .ss-actions .file-button {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+.spell-sound-row .ss-actions button {
+  padding: 4px 9px;
+  font-size: 12px;
+}
+.spell-sound-row audio {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 420px;
+  height: 32px;
+}
+.spell-sound-row .ss-status {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  color: var(--muted);
+}
+.spell-sound-row .ss-status.ok   { color: var(--ok); }
+.spell-sound-row .ss-status.bad  { color: var(--error); }
+.spell-sound-row .ss-status.warn { color: var(--warn); }
+
 @media (max-width: 1080px) {
   .spells-body { grid-template-columns: 1fr; }
 }
@@ -1109,6 +1425,51 @@ td { overflow-wrap: anywhere; }
       </label>
       <button type="button" id="spellPlayCycle">Play cycle</button>
       <button type="button" id="spellTogglePlay" class="active">Pause All</button>
+      <button type="button" id="spellClearCache" title="Drop all decoded TGR sprites from in-memory cache">Clear cache (0)</button>
+    </div>
+    <div class="spells-toolbar spells-toolbar-folder" style="margin-top:8px;">
+      <label class="file-button" title="One-time pick: select the Kohan_AG/ folder so the viewer can auto-load every required asset for a spell.">
+        Load Kohan_AG folder
+        <input id="spellFolderPicker" type="file" webkitdirectory directory multiple hidden>
+      </label>
+      <span id="spellFolderStatus" class="slot-target" style="min-width:240px;">No folder indexed yet - drag/drop per slot, or pick Kohan_AG/ to auto-load.</span>
+      <span class="grow"></span>
+      <button type="button" id="spellLoadAll" disabled title="Load every required TGR + WAV for the selected spell from the indexed folder.">Load All Assets</button>
+    </div>
+    <div id="spellRequiredAssets" class="spell-required-assets" hidden>
+      <div class="spell-required-head">
+        <strong>Required assets for this spell</strong>
+        <span class="spell-required-summary" id="spellRequiredSummary"></span>
+      </div>
+      <ul id="spellRequiredList" class="spell-required-list"></ul>
+    </div>
+    <div id="spellDecodeProgress" class="spell-progress" hidden>
+      <span class="spell-progress-label">Idle</span>
+      <div class="spell-progress-bar"><div class="spell-progress-fill"></div></div>
+    </div>
+
+    <div id="spellReportMenu" class="spell-report-menu" hidden>
+      <button type="button" data-issue="wrong-animation">Report wrong animation</button>
+      <button type="button" data-issue="wrong-sound">Report wrong sound</button>
+      <button type="button" data-issue="wrong-projectile">Report wrong projectile</button>
+      <button type="button" data-issue="wrong-portrait">Report wrong portrait</button>
+      <button type="button" data-issue="missing-in-source">Report missing in source</button>
+      <button type="button" data-issue="custom">Custom note...</button>
+    </div>
+
+    <div id="spellReportModal" class="spell-report-modal" hidden>
+      <div class="spell-report-card">
+        <div class="spell-report-head">
+          <h3>Generated Report Prompt</h3>
+          <button type="button" id="spellReportClose" class="report-close">x</button>
+        </div>
+        <p class="muted">Right-click another asset to add more findings, or copy this text and paste it back to the assistant.</p>
+        <textarea id="spellReportText" rows="14" spellcheck="false"></textarea>
+        <div class="spell-report-actions">
+          <button type="button" id="spellReportCopy">Copy to clipboard</button>
+          <span id="spellReportCopyStatus" class="muted"></span>
+        </div>
+      </div>
     </div>
 
     <div class="spells-body">
@@ -1122,9 +1483,26 @@ td { overflow-wrap: anywhere; }
 
       <div>
         <div class="spell-slots" id="spellSlots">
+          <div class="spell-slot empty" data-slot="portrait">
+            <div class="spell-slot-head">
+              <h3>Caster Portrait<span class="slot-loaded-badge">LOADED</span></h3>
+              <span class="slot-status" data-role="status">No portrait</span>
+            </div>
+            <div class="slot-target" data-role="target">-</div>
+            <div class="spell-canvas-wrap"><canvas data-role="canvas" width="160" height="160"></canvas></div>
+            <div class="slot-actions">
+              <label class="file-button">
+                Load TGR
+                <input type="file" data-role="picker" accept=".tgr" hidden>
+              </label>
+              <button type="button" data-role="clear">Clear</button>
+              <span class="frame-readout" data-role="frames">-</span>
+            </div>
+          </div>
+
           <div class="spell-slot empty" data-slot="unit">
             <div class="spell-slot-head">
-              <h3>Caster Unit (AttackB cast pose)</h3>
+              <h3>Caster Unit (AttackB cast pose)<span class="slot-loaded-badge">LOADED</span></h3>
               <span class="slot-status" data-role="status">No TGR loaded</span>
             </div>
             <div class="slot-target" data-role="target">-</div>
@@ -1141,7 +1519,7 @@ td { overflow-wrap: anywhere; }
 
           <div class="spell-slot empty" data-slot="caster">
             <div class="spell-slot-head">
-              <h3>Caster Effect</h3>
+              <h3>Caster Effect<span class="slot-loaded-badge">LOADED</span></h3>
               <span class="slot-status" data-role="status">No TGR loaded</span>
             </div>
             <div class="slot-target" data-role="target">-</div>
@@ -1158,7 +1536,7 @@ td { overflow-wrap: anywhere; }
 
           <div class="spell-slot empty" data-slot="projectile">
             <div class="spell-slot-head">
-              <h3>Projectile</h3>
+              <h3>Projectile<span class="slot-loaded-badge">LOADED</span></h3>
               <span class="slot-status" data-role="status">No TGR loaded</span>
             </div>
             <div class="slot-target" data-role="target">-</div>
@@ -1175,7 +1553,7 @@ td { overflow-wrap: anywhere; }
 
           <div class="spell-slot empty" data-slot="impact">
             <div class="spell-slot-head">
-              <h3>Target Impact</h3>
+              <h3>Target Impact<span class="slot-loaded-badge">LOADED</span></h3>
               <span class="slot-status" data-role="status">No TGR loaded</span>
             </div>
             <div class="slot-target" data-role="target">-</div>
@@ -1192,7 +1570,7 @@ td { overflow-wrap: anywhere; }
 
           <div class="spell-slot empty" data-slot="loop">
             <div class="spell-slot-head">
-              <h3>Target Loop / Aura</h3>
+              <h3>Target Loop / Aura<span class="slot-loaded-badge">LOADED</span></h3>
               <span class="slot-status" data-role="status">No TGR loaded</span>
             </div>
             <div class="slot-target" data-role="target">-</div>
@@ -1208,18 +1586,12 @@ td { overflow-wrap: anywhere; }
           </div>
         </div>
 
-        <div class="spell-sound" id="spellSoundBlock" style="margin-top:12px;">
-          <h3>Cast Sound</h3>
-          <div class="sound-row">
-            <label class="file-button">
-              Load WAV
-              <input type="file" id="spellSoundPicker" accept=".wav,audio/*" hidden>
-            </label>
-            <button type="button" id="spellSoundPlay">Play</button>
-            <span class="slot-target" id="spellSoundTarget">-</span>
+        <div class="spell-sound-chain" id="spellSoundChain" style="margin-top:12px;">
+          <div class="spell-sound-chain-head">
+            <h3>Sound Chain</h3>
+            <span class="muted" id="spellSoundChainHint">(no spell selected)</span>
           </div>
-          <audio id="spellSoundAudio" controls preload="none"></audio>
-          <span class="slot-status" id="spellSoundStatus">No WAV loaded</span>
+          <ul class="spell-sound-list" id="spellSoundList"></ul>
         </div>
       </div>
     </div>
@@ -2735,10 +3107,15 @@ const casterUnitsPayload = window.CASTER_UNITS_PAYLOAD || { units: [] };
 const casterUnitsList = Array.isArray(casterUnitsPayload.units) ? casterUnitsPayload.units : [];
 const casterUnitsById = new Map(casterUnitsList.map(u => [u.unitId, u]));
 
+// "portrait" is the caster's unit icon/hero portrait (single frame).
 // "unit" is the caster TGR slot (AttackB cast pose, fallback chain). The other
 // four slots are spell effects sourced from the spell record's `suggested.*`.
+// `casterField` -> field on the casterUnits payload; `suggestField` -> field
+// on the spell record's `suggested` block. Mutually exclusive per slot.
 const SPELL_SLOT_DEFS = [
-  { key: "unit",       title: "Caster Unit",         suggestField: null,
+  { key: "portrait",   title: "Caster Portrait",     casterField: "portraitTgr",
+    singleFrame: true },
+  { key: "unit",       title: "Caster Unit",         casterField: "spriteTgr",
     animFallback: [2, 1, 0, 3] },                   // AttackB, AttackA, Walk, Idle
   { key: "caster",     title: "Caster Effect",      suggestField: "casterTgr"     },
   { key: "projectile", title: "Projectile",         suggestField: "projectileTgr" },
@@ -2746,12 +3123,24 @@ const SPELL_SLOT_DEFS = [
   { key: "loop",       title: "Target Loop / Aura", suggestField: "loopTgr"       },
 ];
 
+// Sound chain rows. `sourceKey` maps to spell.sounds[sourceKey] (raw path,
+// e.g. "spells\\fireball_cast.wav") and `wavField` to spell.suggested[wavField]
+// (UPPERCASE basename for the asset-index lookup). slotKey == `sound:<k>`
+// so the right-click report system can disambiguate from TGR slots.
+const SPELL_SOUND_DEFS = [
+  { key: "cast",         title: "Cast",          sourceKey: "cast",         wavField: "castWav"         },
+  { key: "casterFx",     title: "Caster FX",     sourceKey: "casterFx",     wavField: "casterFxWav"     },
+  { key: "impact",       title: "Impact",        sourceKey: "impact",       wavField: "impactWav"       },
+  { key: "loop",         title: "Target Loop",   sourceKey: "loop",         wavField: "loopWav"         },
+  { key: "targetCastFx", title: "Target Cast FX",sourceKey: "targetCastFx", wavField: "targetCastFxWav" },
+];
+
 const spellSlotState = new Map();       // slotKey -> { sprite, frames[], frameIdx, lastAt, canvas, ctx, els, currentFileName }
+const spellSoundState = new Map();      // soundKey -> { def, els, audio, currentFileName, objectUrl }
 let spellSelectedId = null;
 let spellSelectedCasterId = null;       // currently selected caster unit (or null = "All spells")
 let spellGlobalPlaying = true;
 let spellGlobalFps = 12;
-let spellSoundUrl = null;
 let spellsInitialized = false;
 
 function spellsInit() {
@@ -2842,49 +3231,28 @@ function spellsInit() {
     });
   }
 
-  // Sound block.
-  const soundPicker = $("spellSoundPicker");
-  const soundPlay = $("spellSoundPlay");
-  const soundAudio = $("spellSoundAudio");
-  const soundBlock = $("spellSoundBlock");
-  if (soundPicker) {
-    soundPicker.addEventListener("change", event => {
-      const file = event.target.files && event.target.files[0];
-      if (file) spellLoadSoundFile(file);
-      soundPicker.value = "";
-    });
+  // Sound chain rows are rendered dynamically per-spell by
+  // spellRenderSoundChain(). Rebinding happens there.
+
+  // Folder picker (one-time, builds in-memory index of every TGR/WAV).
+  const folderPicker = $("spellFolderPicker");
+  const loadAllBtn = $("spellLoadAll");
+  if (folderPicker) {
+    if (!spellFolderSupported()) {
+      spellSetFolderStatus(
+        "Browser does not support folder picking. Keep using per-slot drag-drop.",
+        "bad"
+      );
+      folderPicker.disabled = true;
+    } else {
+      folderPicker.addEventListener("change", event => {
+        spellOnFolderPicked(Array.from(event.target.files || []));
+        folderPicker.value = "";
+      });
+    }
   }
-  if (soundPlay && soundAudio) {
-    soundPlay.addEventListener("click", () => {
-      if (!soundAudio.src) {
-        $("spellSoundStatus").textContent = "Drop or pick a .wav first.";
-        $("spellSoundStatus").className = "slot-status warn";
-        return;
-      }
-      try {
-        soundAudio.currentTime = 0;
-        soundAudio.play();
-      } catch (err) {
-        $("spellSoundStatus").textContent = `Play failed: ${err.message}`;
-        $("spellSoundStatus").className = "slot-status bad";
-      }
-    });
-  }
-  if (soundBlock) {
-    soundBlock.addEventListener("dragover", event => {
-      event.preventDefault();
-      event.stopPropagation();
-    });
-    soundBlock.addEventListener("drop", event => {
-      const files = Array.from((event.dataTransfer && event.dataTransfer.files) || []);
-      const wav = files.find(f => /\.wav$/i.test(f.name));
-      if (wav) {
-        event.preventDefault();
-        event.stopPropagation();
-        document.body.classList.remove("dragging");
-        spellLoadSoundFile(wav);
-      }
-    });
+  if (loadAllBtn) {
+    loadAllBtn.addEventListener("click", () => { spellLoadAllFromIndex(); });
   }
 
   // Toolbar.
@@ -2921,6 +3289,9 @@ function spellsInit() {
 
   // Drive the spell animation loop.
   requestAnimationFrame(spellTick);
+
+  // Wire right-click report flow once slots are mounted.
+  spellReportInstall();
 }
 
 function spellsOnViewActivated() {
@@ -2931,8 +3302,8 @@ function spellSelect(id) {
   spellSelectedId = id;
   const spell = spellsById.get(id);
   spellRenderInfo(spell);
-  // Refresh suggested filenames on the effect slots (unit slot is driven by the
-  // caster picker, not the spell).
+  // Refresh suggested filenames on the effect slots (unit/portrait slots are
+  // driven by the caster picker, not the spell).
   for (const def of SPELL_SLOT_DEFS) {
     if (!def.suggestField) continue;
     const state = spellSlotState.get(def.key);
@@ -2944,12 +3315,12 @@ function spellSelect(id) {
       state.els.status.className = "slot-status";
     }
   }
-  // Sound suggestion.
-  const soundTarget = $("spellSoundTarget");
-  if (soundTarget) {
-    const wav = spell && spell.suggested ? spell.suggested.soundWav : "";
-    soundTarget.textContent = wav ? `Drop: ${wav}` : "(no sound listed)";
-  }
+  // Rebuild the multi-row Sound Chain UI for this spell.
+  spellRenderSoundChain(spell);
+  spellRefreshRequiredList();
+  // Auto-load all assets if folder already indexed — saves the user
+  // pressing Load All on every spell change.
+  if (window.kohanAssetIndex) spellLoadAllFromIndex();
 }
 
 function spellPopulatePicker(unit) {
@@ -3004,19 +3375,32 @@ function spellSelectCaster(unitId) {
       spriteEl.textContent = "-";
     }
   }
-  // Update unit-slot suggested filename (don't re-decode any loaded TGR).
-  const unitState = spellSlotState.get("unit");
-  if (unitState) {
-    const suggested = unit ? (unit.spriteTgr || "") : "";
-    unitState.els.target.textContent = suggested
+  // Update suggested filename on every caster-driven slot (unit, portrait).
+  for (const def of SPELL_SLOT_DEFS) {
+    if (!def.casterField) continue;
+    const state = spellSlotState.get(def.key);
+    if (!state) continue;
+    const suggested = unit ? (unit[def.casterField] || "") : "";
+    state.els.target.textContent = suggested
       ? `Drop: ${suggested}`
-      : "(pick a caster unit to see suggested TGR)";
-    if (!unitState.sprite) {
-      unitState.els.status.textContent = suggested ? "Awaiting drop" : "No TGR loaded";
-      unitState.els.status.className = "slot-status";
+      : (def.key === "portrait"
+          ? "(pick a caster unit to see portrait TGR)"
+          : "(pick a caster unit to see suggested TGR)");
+    if (!state.sprite) {
+      state.els.status.textContent = suggested
+        ? "Awaiting drop"
+        : (def.key === "portrait" ? "No portrait" : "No TGR loaded");
+      state.els.status.className = "slot-status";
     }
   }
   spellPopulatePicker(unit);
+  spellRefreshRequiredList();
+  // Auto-load all assets if folder already indexed — saves the user
+  // pressing Load All on every caster change. spellPopulatePicker may
+  // have already triggered spellSelect → its auto-load; we still call
+  // here so a caster-only change (same spell) re-resolves portrait +
+  // caster-unit slots that depend on the caster, not the spell.
+  if (window.kohanAssetIndex) spellLoadAllFromIndex();
 }
 
 function spellPlayCastCycle() {
@@ -3033,16 +3417,17 @@ function spellPlayCastCycle() {
     toggle.textContent = "Pause All";
     toggle.classList.add("active");
   }
-  const audio = $("spellSoundAudio");
-  const status = $("spellSoundStatus");
-  if (audio && audio.src) {
+  // Play the cast sound (only — impact / loop fire later in the cycle, the
+  // user can hit Play on those rows independently).
+  const cast = spellSoundState.get("cast");
+  if (cast && cast.audio && cast.audio.src) {
     try {
-      audio.currentTime = 0;
-      audio.play();
+      cast.audio.currentTime = 0;
+      cast.audio.play();
     } catch (err) {
-      if (status) {
-        status.textContent = `Play failed: ${err.message}`;
-        status.className = "slot-status bad";
+      if (cast.els && cast.els.status) {
+        cast.els.status.textContent = `Play failed: ${err.message}`;
+        cast.els.status.className = "ss-status bad";
       }
     }
   }
@@ -3091,7 +3476,20 @@ function spellRenderInfo(spell) {
   if (spell.targetDoCastEffects && spell.targetDoCastEffects.length) fxRows.push(["Target Cast", spell.targetDoCastEffects.join(", ")]);
   if (spell.destinationEffects && spell.destinationEffects.length) fxRows.push(["Destination", spell.destinationEffects.join(", ")]);
   if (spell.targetLoopEffects && spell.targetLoopEffects.length) fxRows.push(["Target Loop", spell.targetLoopEffects.join(", ")]);
-  if (spell.sound) fxRows.push(["Sound", spell.sound]);
+  // List every sound stage that the baker resolved. The cast sound is the
+  // historical "Sound" field; the rest come from projectile / effect INI
+  // walks. Falls back to the legacy spell.sound string if .sounds wasn't
+  // baked (older payload schema).
+  if (spell.sounds) {
+    for (const def of SPELL_SOUND_DEFS) {
+      const v = spell.sounds[def.sourceKey];
+      if (v) fxRows.push([`${def.title} sound`, v]);
+    }
+    const extras = spell.sounds.impactExtras || [];
+    extras.forEach((s, i) => fxRows.push([`Impact #${i + 2} sound`, s]));
+  } else if (spell.sound) {
+    fxRows.push(["Sound", spell.sound]);
+  }
   fx.innerHTML = fxRows.map(([k, v]) =>
     `<div class="row"><span>${esc(k)}<\/span><span>${esc(v)}<\/span><\/div>`
   ).join("");
@@ -3119,14 +3517,81 @@ function pickAnimFrames(sprite, fallback) {
   return null;
 }
 
+// Module-scope decoded-TGR cache. Key = name + size + mtime so dropping
+// the same file twice (or switching spells that reuse e.g. FIREBALL.TGR)
+// skips the full parseTgrBytes pass. Stored entries hold the decoded
+// sprite plus the unfiltered frame array — slot-side anim picking still
+// runs per-slot (cheap) so caster vs projectile slots can share one
+// cached TGR.
+const spellTgrCache = new Map();
+function spellTgrCacheKey(file) {
+  return `${file.name}|${file.size}|${file.lastModified || 0}`;
+}
+function spellCacheRefreshBtn() {
+  const btn = document.getElementById("spellClearCache");
+  if (btn) btn.textContent = `Clear cache (${spellTgrCache.size})`;
+}
+function spellClearTgrCache() {
+  spellTgrCache.clear();
+  spellCacheRefreshBtn();
+  spellProgressShow(`Cache cleared`, 1.0, "ok");
+  setTimeout(spellProgressHide, 1200);
+}
+function spellProgressShow(label, fraction, tone) {
+  const wrap = document.getElementById("spellDecodeProgress");
+  if (!wrap) return;
+  wrap.hidden = false;
+  wrap.querySelector(".spell-progress-label").textContent = label;
+  const fill = wrap.querySelector(".spell-progress-fill");
+  fill.style.width = `${Math.max(0, Math.min(1, fraction)) * 100}%`;
+  // Preserve iPhone-style pill glossy gradient; tone tints the dominant
+  // color. CSS rule provides the shimmer + inset highlight.
+  if (tone === "ok") {
+    fill.style.background = `linear-gradient(180deg,
+      rgba(255,255,255,0.40) 0%,
+      rgba(140,225,160,0.95) 35%,
+      rgba(92,194,124,0.95) 100%)`;
+    fill.style.boxShadow = `0 0 10px rgba(92,194,124,0.65),
+      0 1px 1px rgba(255,255,255,0.32) inset`;
+  } else if (tone === "bad") {
+    fill.style.background = `linear-gradient(180deg,
+      rgba(255,255,255,0.35) 0%,
+      rgba(255,140,140,0.95) 35%,
+      rgba(255,98,98,0.95) 100%)`;
+    fill.style.boxShadow = `0 0 10px rgba(255,98,98,0.65),
+      0 1px 1px rgba(255,255,255,0.30) inset`;
+  } else {
+    fill.style.background = "";
+    fill.style.boxShadow = "";
+  }
+}
+function spellProgressHide() {
+  const wrap = document.getElementById("spellDecodeProgress");
+  if (wrap) wrap.hidden = true;
+}
+
 async function spellLoadTgrIntoSlot(slotKey, file) {
   const state = spellSlotState.get(slotKey);
   if (!state) return;
+  const key = spellTgrCacheKey(file);
+  const cached = spellTgrCache.get(key);
   state.els.status.textContent = `Decoding ${file.name}...`;
   state.els.status.className = "slot-status";
+  spellProgressShow(`${slotKey}: decoding ${file.name}`, 0.05);
   try {
-    const u8 = new Uint8Array(await file.arrayBuffer());
-    const sprite = parseTgrBytes(u8, file.name);
+    let sprite;
+    if (cached) {
+      sprite = cached;
+      spellProgressShow(`${slotKey}: cache hit ${file.name}`, 0.9, "ok");
+    } else {
+      spellProgressShow(`${slotKey}: reading ${file.name}`, 0.2);
+      const u8 = new Uint8Array(await file.arrayBuffer());
+      spellProgressShow(`${slotKey}: parsing ${file.name}`, 0.6);
+      sprite = parseTgrBytes(u8, file.name);
+      spellTgrCache.set(key, sprite);
+      spellCacheRefreshBtn();
+      spellProgressShow(`${slotKey}: parsed ${file.name}`, 0.9, "ok");
+    }
     const allFrames = (sprite.frames || []).filter(Boolean);
     if (!allFrames.length) throw new Error("no decoded frames");
     let frames = allFrames;
@@ -3137,6 +3602,9 @@ async function spellLoadTgrIntoSlot(slotKey, file) {
         frames = picked.frames;
         chosenSlot = picked.chosenSlot;
       }
+    } else if (state.def.singleFrame) {
+      // Portraits etc. -- show only frame 0, no animation.
+      frames = [allFrames[0]];
     }
     state.sprite = sprite;
     state.frames = frames;
@@ -3149,9 +3617,11 @@ async function spellLoadTgrIntoSlot(slotKey, file) {
     if (state.def.key === "unit") {
       const stem = (file.name || "").replace(/\.tgr$/i, "").toUpperCase();
       const animLabel = slotTagName ? `${slotTagName} dir0` : "all frames";
-      state.els.status.textContent = `Loaded: ${stem} (${frames.length} frames, ${animLabel})`;
+      state.els.status.textContent = `✓ LOADED ${stem} (${frames.length} frames, ${animLabel})`;
+    } else if (state.def.singleFrame) {
+      state.els.status.textContent = `✓ LOADED ${file.name} (frame 0)`;
     } else {
-      state.els.status.textContent = `OK ${file.name}`;
+      state.els.status.textContent = `✓ LOADED ${file.name}`;
     }
     state.els.status.className = "slot-status ok";
     const dims = `${frames[0].width}x${frames[0].height}`;
@@ -3162,6 +3632,8 @@ async function spellLoadTgrIntoSlot(slotKey, file) {
     cv.width = frames[0].width;
     cv.height = frames[0].height;
     spellDrawFrame(state, 0);
+    spellProgressShow(`${slotKey}: ready (${frames.length} frames)`, 1.0, "ok");
+    setTimeout(spellProgressHide, 700);
   } catch (err) {
     state.sprite = null;
     state.frames = [];
@@ -3170,6 +3642,8 @@ async function spellLoadTgrIntoSlot(slotKey, file) {
     state.els.frames.textContent = "-";
     state.els.root.classList.add("empty");
     state.els.root.classList.remove("loaded");
+    spellProgressShow(`${slotKey}: ${err.message}`, 1.0, "bad");
+    setTimeout(spellProgressHide, 1800);
   }
 }
 
@@ -3200,20 +3674,622 @@ function spellDrawFrame(state, frameIdx) {
   state.els.ctx.putImageData(new ImageData(frame.rgba, frame.width, frame.height), 0, 0);
 }
 
-function spellLoadSoundFile(file) {
-  const audio = $("spellSoundAudio");
-  const status = $("spellSoundStatus");
-  if (!audio || !status) return;
-  if (spellSoundUrl) {
-    try { URL.revokeObjectURL(spellSoundUrl); } catch {}
-    spellSoundUrl = null;
+// ---------------------------------------------------------------------------
+// Multi-row Sound Chain
+// ---------------------------------------------------------------------------
+// `spellSoundState` is keyed by SPELL_SOUND_DEFS[].key ("cast", "impact", ...)
+// and holds the per-row DOM refs + audio element so the asset-index loader,
+// drag/drop, picker, and Play button can share a single code path. The chain
+// is rebuilt on every spell change because the *set* of rows depends on which
+// `spell.sounds` fields are populated.
+
+function spellClearSoundState() {
+  for (const st of spellSoundState.values()) {
+    if (st.objectUrl) {
+      try { URL.revokeObjectURL(st.objectUrl); } catch {}
+    }
   }
-  spellSoundUrl = URL.createObjectURL(file);
-  audio.src = spellSoundUrl;
-  status.textContent = `✓ LOADED  ${file.name}`;
-  status.className = "slot-status ok";
-  const block = $("spellSoundBlock");
-  if (block) block.classList.add("loaded");
+  spellSoundState.clear();
+}
+
+function spellSoundRowsForSpell(spell) {
+  // Return the SPELL_SOUND_DEFS entries that have an actual filename baked
+  // in for this spell. The "cast" row is always shown when present; others
+  // only appear if the baker resolved a wav path.
+  const out = [];
+  if (!spell || !spell.sounds || !spell.suggested) return out;
+  for (const def of SPELL_SOUND_DEFS) {
+    const raw = spell.sounds[def.sourceKey] || "";
+    const wav = spell.suggested[def.wavField] || "";
+    if (raw || wav) out.push({ def, raw, wav });
+  }
+  return out;
+}
+
+function spellRenderSoundChain(spell) {
+  const list = $("spellSoundList");
+  const hint = $("spellSoundChainHint");
+  if (!list) return;
+  spellClearSoundState();
+  list.innerHTML = "";
+  const rows = spellSoundRowsForSpell(spell);
+  if (hint) {
+    if (!spell) hint.textContent = "(no spell selected)";
+    else if (!rows.length) hint.textContent = "(no audio declared for this spell)";
+    else hint.textContent = `${rows.length} stage${rows.length === 1 ? "" : "s"}`;
+  }
+  if (!rows.length) return;
+
+  for (const { def, raw, wav } of rows) {
+    const li = document.createElement("li");
+    li.className = "spell-sound-row";
+    li.dataset.soundKey = def.key;
+    li.innerHTML = `
+      <div class="ss-label">${esc(def.title)} <span class="ss-badge">LOADED</span></div>
+      <div class="ss-meta">
+        <span class="ss-avail none" data-role="avail">?</span>
+        <span class="ss-name" data-role="name">${esc(wav || "(no asset)")}</span>
+        <span class="muted" data-role="raw">${esc(raw)}</span>
+      </div>
+      <div class="ss-actions">
+        <label class="file-button">
+          Load WAV
+          <input type="file" data-role="picker" accept=".wav,audio/*" hidden>
+        </label>
+        <button type="button" data-role="play">Play</button>
+        <button type="button" data-role="clear">Clear</button>
+      </div>
+      <audio data-role="audio" controls preload="none"></audio>
+      <span class="ss-status" data-role="status">${wav ? "Awaiting WAV" : "Not used"}</span>
+    `;
+    list.appendChild(li);
+
+    const els = {
+      root: li,
+      avail: li.querySelector('[data-role="avail"]'),
+      name:  li.querySelector('[data-role="name"]'),
+      raw:   li.querySelector('[data-role="raw"]'),
+      picker:li.querySelector('input[data-role="picker"]'),
+      play:  li.querySelector('button[data-role="play"]'),
+      clear: li.querySelector('button[data-role="clear"]'),
+      audio: li.querySelector('audio[data-role="audio"]'),
+      status:li.querySelector('[data-role="status"]'),
+    };
+    const state = {
+      def,
+      els,
+      audio: els.audio,
+      objectUrl: null,
+      currentFileName: "",
+      expectedWav: wav,
+      rawPath: raw,
+    };
+    spellSoundState.set(def.key, state);
+
+    // Picker.
+    els.picker.addEventListener("change", event => {
+      const file = event.target.files && event.target.files[0];
+      if (file) spellLoadSoundIntoRow(def.key, file);
+      els.picker.value = "";
+    });
+    // Play.
+    els.play.addEventListener("click", () => {
+      if (!els.audio.src) {
+        els.status.textContent = "Drop or pick a .wav first.";
+        els.status.className = "ss-status warn";
+        return;
+      }
+      try {
+        els.audio.currentTime = 0;
+        els.audio.play();
+      } catch (err) {
+        els.status.textContent = `Play failed: ${err.message}`;
+        els.status.className = "ss-status bad";
+      }
+    });
+    // Clear.
+    els.clear.addEventListener("click", () => spellClearSoundRow(def.key));
+    // Drag/drop.
+    li.addEventListener("dragover", event => {
+      event.preventDefault();
+      event.stopPropagation();
+      li.classList.add("dropping");
+    });
+    li.addEventListener("dragleave", () => li.classList.remove("dropping"));
+    li.addEventListener("drop", event => {
+      li.classList.remove("dropping");
+      const files = Array.from((event.dataTransfer && event.dataTransfer.files) || []);
+      const wavFile = files.find(f => /\.wav$/i.test(f.name));
+      if (wavFile) {
+        event.preventDefault();
+        event.stopPropagation();
+        document.body.classList.remove("dragging");
+        spellLoadSoundIntoRow(def.key, wavFile);
+      }
+    });
+    // Right-click report.
+    li.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      spellReportShowMenu(
+        e.clientX, e.clientY,
+        spellReportSnapshotCtx(`sound:${def.key}`),
+      );
+    });
+
+    // Initial availability paint against the asset index.
+    spellSoundUpdateAvail(def.key);
+  }
+}
+
+function spellSoundUpdateAvail(soundKey) {
+  const st = spellSoundState.get(soundKey);
+  if (!st) return;
+  const idx = window.kohanAssetIndex;
+  if (!st.expectedWav) {
+    st.els.avail.textContent = "-";
+    st.els.avail.className = "ss-avail none";
+    return;
+  }
+  if (!idx) {
+    st.els.avail.textContent = "?";
+    st.els.avail.className = "ss-avail none";
+    return;
+  }
+  if (idx.wavByName.has(st.expectedWav)) {
+    st.els.avail.textContent = "✓";
+    st.els.avail.className = "ss-avail ok";
+  } else {
+    st.els.avail.textContent = "✗";
+    st.els.avail.className = "ss-avail miss";
+  }
+}
+
+function spellLoadSoundIntoRow(soundKey, file) {
+  const st = spellSoundState.get(soundKey);
+  if (!st || !file) return;
+  if (st.objectUrl) {
+    try { URL.revokeObjectURL(st.objectUrl); } catch {}
+    st.objectUrl = null;
+  }
+  st.objectUrl = URL.createObjectURL(file);
+  st.audio.src = st.objectUrl;
+  st.currentFileName = file.name || "";
+  st.els.status.textContent = `LOADED  ${st.currentFileName}`;
+  st.els.status.className = "ss-status ok";
+  st.els.root.classList.add("loaded");
+}
+
+function spellClearSoundRow(soundKey) {
+  const st = spellSoundState.get(soundKey);
+  if (!st) return;
+  if (st.objectUrl) {
+    try { URL.revokeObjectURL(st.objectUrl); } catch {}
+    st.objectUrl = null;
+  }
+  st.audio.removeAttribute("src");
+  st.audio.load();
+  st.currentFileName = "";
+  st.els.status.textContent = "Cleared";
+  st.els.status.className = "ss-status";
+  st.els.root.classList.remove("loaded");
+}
+
+// ---------------------------------------------------------------------------
+// Folder indexing + Load-All flow.
+// `window.kohanAssetIndex` is { tgrByName: Map, wavByName: Map } keyed by
+// UPPERCASE basename. Built once when the user picks Kohan_AG/.
+// ---------------------------------------------------------------------------
+window.kohanAssetIndex = window.kohanAssetIndex || null;
+
+function spellFolderSupported() {
+  // `webkitdirectory` is the only cross-browser way without the File System
+  // Access API. Chrome/Edge/Opera support it; Firefox added it too. Safari is
+  // shaky on file:// but works on http(s)://.
+  const probe = document.createElement("input");
+  return "webkitdirectory" in probe || "directory" in probe;
+}
+
+function spellIndexFolderFiles(fileList) {
+  const tgrByName = new Map();
+  const wavByName = new Map();
+  for (const file of fileList) {
+    const name = (file.name || "").toUpperCase();
+    if (!name) continue;
+    if (name.endsWith(".TGR") && !tgrByName.has(name)) tgrByName.set(name, file);
+    else if (name.endsWith(".WAV") && !wavByName.has(name)) wavByName.set(name, file);
+  }
+  return { tgrByName, wavByName };
+}
+
+function spellSetFolderStatus(text, tone) {
+  const el = $("spellFolderStatus");
+  if (!el) return;
+  el.textContent = text;
+  el.style.color = tone === "ok" ? "var(--ok)" : (tone === "bad" ? "var(--error)" : "");
+}
+
+function spellOnFolderPicked(fileList) {
+  if (!fileList || !fileList.length) {
+    spellSetFolderStatus("No files in folder pick.", "bad");
+    return;
+  }
+  // Extract the top-level folder name so the user can verify they picked
+  // the right tree. webkitRelativePath = "<rootFolder>/sub/file" — the
+  // first segment is the picked folder's own name.
+  const rel0 = fileList[0].webkitRelativePath || fileList[0].name;
+  const rootName = rel0.split(/[\\/]/)[0] || "(unnamed)";
+  spellSetFolderStatus(
+    `Indexing ${fileList.length} files from "${rootName}"...`,
+    null
+  );
+  // Defer to next frame so the label paints first.
+  requestAnimationFrame(() => {
+    const idx = spellIndexFolderFiles(fileList);
+    window.kohanAssetIndex = idx;
+    const tgrN = idx.tgrByName.size;
+    const wavN = idx.wavByName.size;
+    // Kohan_AG/ root has ~2000 TGRs + ~500 WAVs. A small count means the
+    // user picked a subfolder by mistake — surface a strong warning.
+    const looksWrong = tgrN < 200 || wavN < 100;
+    const hint = looksWrong
+      ? ` ⚠ Looks like a subfolder. Re-pick Kohan_AG/ root (expect ~2000 TGRs, ~500 WAVs).`
+      : ``;
+    spellSetFolderStatus(
+      `Indexed ${tgrN} TGRs, ${wavN} WAVs from "${rootName}".${hint}`,
+      looksWrong ? "bad" : "ok"
+    );
+    const btn = $("spellLoadAll");
+    if (btn) btn.disabled = false;
+    spellRefreshRequiredList();
+    // Folder just landed and a spell+caster may already be picked —
+    // kick off the first auto-load so the user sees animations + sound
+    // immediately without clicking Load All.
+    if (!looksWrong) spellLoadAllFromIndex();
+  });
+}
+
+// Build the canonical "required assets" list for the currently-selected spell
+// + caster. Each entry: { slotKey, title, name, kind: "tgr"|"wav", required }.
+function spellRequiredAssets() {
+  const spell = spellSelectedId ? spellsById.get(spellSelectedId) : null;
+  const caster = spellSelectedCasterId ? casterUnitsById.get(spellSelectedCasterId) : null;
+  const out = [];
+  for (const def of SPELL_SLOT_DEFS) {
+    let name = "";
+    if (def.casterField && caster) name = caster[def.casterField] || "";
+    else if (def.suggestField && spell && spell.suggested) name = spell.suggested[def.suggestField] || "";
+    out.push({
+      slotKey: def.key,
+      title: def.title,
+      name: name ? String(name).toUpperCase() : "",
+      kind: "tgr",
+      required: !!name,
+    });
+  }
+  // Sound chain entries (each stage that the baker resolved gets its own
+  // row, so Load All can fetch every WAV and the required-asset bar can
+  // show per-stage ✓/✗ availability against kohanAssetIndex.wavByName).
+  if (spell && spell.sounds && spell.suggested) {
+    for (const def of SPELL_SOUND_DEFS) {
+      const wav = spell.suggested[def.wavField] || "";
+      const raw = spell.sounds[def.sourceKey] || "";
+      if (!wav && !raw) continue;
+      out.push({
+        slotKey: `sound:${def.key}`,
+        title: `${def.title} Sound`,
+        // Baker already uppercased the WAV basename in suggested.<wavField>
+        // (e.g. "FIREBALL_CAST.WAV"). Belt-and-braces: re-upper here so a
+        // future schema tweak that drops normalization still matches.
+        name: wav ? String(wav).toUpperCase() : "",
+        kind: "wav",
+        required: !!wav,
+      });
+    }
+  }
+  return out;
+}
+
+function spellRefreshRequiredList() {
+  const wrap = $("spellRequiredAssets");
+  const list = $("spellRequiredList");
+  const summary = $("spellRequiredSummary");
+  if (!wrap || !list) return;
+  const items = spellRequiredAssets();
+  const hasAny = items.some(it => it.required);
+  if (!hasAny) {
+    wrap.hidden = true;
+    return;
+  }
+  wrap.hidden = false;
+  const idx = window.kohanAssetIndex;
+  let found = 0, missing = 0, total = 0;
+  const rows = [];
+  for (const it of items) {
+    if (!it.required) {
+      rows.push(
+        `<li class="none"><span class="glyph">-</span>` +
+        `<span>${esc(it.title)}: not used</span></li>`
+      );
+      continue;
+    }
+    total++;
+    let glyph = "?";
+    let cls = "miss";
+    if (idx) {
+      const map = it.kind === "wav" ? idx.wavByName : idx.tgrByName;
+      if (map.has(it.name)) { glyph = "✓"; cls = "ok"; found++; }
+      else                  { glyph = "✗"; cls = "miss"; missing++; }
+    } else {
+      cls = "none";
+      glyph = "?";
+    }
+    rows.push(
+      `<li class="${cls}"><span class="glyph">${glyph}</span>` +
+      `<span>${esc(it.name)}</span>` +
+      `<span class="slot-tag">${esc(it.title)}</span></li>`
+    );
+  }
+  list.innerHTML = rows.join("");
+  if (summary) {
+    if (!idx) {
+      summary.textContent = `${total} files needed - pick Kohan_AG/ to check availability.`;
+    } else {
+      summary.textContent = `${found}/${total} available in index` + (missing ? `, ${missing} missing` : "");
+    }
+  }
+  const loadAllBtn = $("spellLoadAll");
+  if (loadAllBtn) loadAllBtn.disabled = !idx || total === 0;
+  // Repaint per-row availability glyphs on every required-list refresh so
+  // the sound-chain rows reflect the latest asset index without waiting
+  // for the next spell change.
+  for (const key of spellSoundState.keys()) spellSoundUpdateAvail(key);
+}
+
+async function spellLoadAllFromIndex() {
+  const idx = window.kohanAssetIndex;
+  if (!idx) {
+    spellSetFolderStatus("Pick Kohan_AG/ first.", "bad");
+    return;
+  }
+  const items = spellRequiredAssets().filter(it => it.required);
+  if (!items.length) {
+    spellRefreshRequiredList();
+    return;
+  }
+  let ok = 0, miss = 0, done = 0;
+  const total = items.length;
+  spellProgressShow(`Load All: 0/${total} (decoding in parallel)`, 0.02);
+
+  // Parallel pipeline: all file.arrayBuffer() reads start at once and the
+  // browser interleaves the synchronous parseTgrBytes work. WAVs resolve
+  // immediately via <audio src>. Each task updates aggregate progress.
+  const tasks = items.map(async (it) => {
+    try {
+      if (it.kind === "wav") {
+        // slotKey is "sound:<rowKey>" (e.g. "sound:cast").
+        const rowKey = it.slotKey.startsWith("sound:")
+          ? it.slotKey.slice("sound:".length)
+          : "cast";
+        const st = spellSoundState.get(rowKey);
+        const file = idx.wavByName.get(it.name);
+        if (!file) {
+          miss++;
+          if (st && st.els && st.els.status) {
+            st.els.status.textContent = `Missing in index: ${it.name}`;
+            st.els.status.className = "ss-status bad";
+          }
+          return;
+        }
+        spellLoadSoundIntoRow(rowKey, file);
+        if (st) spellSoundUpdateAvail(rowKey);
+        ok++;
+        return;
+      }
+      const file = idx.tgrByName.get(it.name);
+      if (!file) {
+        miss++;
+        const state = spellSlotState.get(it.slotKey);
+        if (state) {
+          state.els.status.textContent = `Missing in index: ${it.name}`;
+          state.els.status.className = "slot-status bad";
+          state.els.target.textContent = `Drop: ${it.name}`;
+        }
+        return;
+      }
+      await spellLoadTgrIntoSlot(it.slotKey, file);
+      ok++;
+    } finally {
+      done++;
+      spellProgressShow(`Load All: ${done}/${total}`, done / total);
+    }
+  });
+
+  await Promise.all(tasks);
+  spellRefreshRequiredList();
+  spellProgressShow(
+    `Load All: ${ok} loaded, ${miss} missing`,
+    1.0,
+    miss ? "bad" : "ok"
+  );
+  setTimeout(spellProgressHide, 1400);
+}
+
+// ===== Right-click report flow =====
+//
+// User right-clicks any spell-slot or the cast-sound block, picks an
+// issue tag from a small menu, and a pre-filled prompt is generated for
+// the assistant. The prompt embeds current spell metadata, caster info,
+// loaded vs expected asset names so the assistant has full context.
+
+let spellReportTargetCtx = null;       // { kind, slotKey, title } — slot/sound under cursor
+const spellReportFindings = [];        // accumulator: multiple findings in one report
+
+function spellReportLabelFor(issue) {
+  switch (issue) {
+    case "wrong-animation":   return "Wrong animation";
+    case "wrong-sound":       return "Wrong sound";
+    case "wrong-projectile":  return "Wrong projectile";
+    case "wrong-portrait":    return "Wrong portrait";
+    case "missing-in-source": return "Asset missing in source folder";
+    case "custom":            return "Custom note";
+    default:                  return issue;
+  }
+}
+
+function spellReportSnapshotCtx(slotKey) {
+  const spell = spellSelectedId ? spellsById.get(spellSelectedId) : null;
+  const caster = spellSelectedCasterId ? casterUnitsById.get(spellSelectedCasterId) : null;
+  const required = spellRequiredAssets().find(it => it.slotKey === slotKey);
+  let loaded = "";
+  let frameCount = 0;
+  if (slotKey && slotKey.startsWith("sound:")) {
+    const rowKey = slotKey.slice("sound:".length);
+    const st = spellSoundState.get(rowKey);
+    if (st) loaded = st.currentFileName || "";
+  } else {
+    const st = spellSlotState.get(slotKey);
+    if (st) {
+      loaded = st.currentFileName || "";
+      frameCount = st.frames ? st.frames.length : 0;
+    }
+  }
+  return {
+    spellId:   spell ? spell.id   : null,
+    spellName: spell ? spell.name : "(no spell selected)",
+    spellSource: spell ? (spell.source || "Base") : "",
+    spellType:   spell ? (spell.type || "")   : "",
+    spellSpecial:spell ? (spell.special || ""): "",
+    casterId:   caster ? caster.unitId    : null,
+    casterName: caster ? (caster.properName || caster.unitId) : "(no caster picked)",
+    slotKey,
+    slotTitle: required ? required.title : slotKey,
+    expectedAsset: required ? required.name : "",
+    loadedAsset: loaded,
+    frameCount,
+  };
+}
+
+function spellReportShowMenu(x, y, ctx) {
+  spellReportTargetCtx = ctx;
+  const menu = document.getElementById("spellReportMenu");
+  if (!menu) return;
+  menu.hidden = false;
+  // Clamp inside viewport.
+  const rect = menu.getBoundingClientRect();
+  const maxX = window.innerWidth - rect.width - 8;
+  const maxY = window.innerHeight - rect.height - 8;
+  menu.style.left = Math.min(x, Math.max(8, maxX)) + "px";
+  menu.style.top = Math.min(y, Math.max(8, maxY)) + "px";
+}
+
+function spellReportHideMenu() {
+  const menu = document.getElementById("spellReportMenu");
+  if (menu) menu.hidden = true;
+}
+
+function spellReportComposePrompt() {
+  const lines = [
+    "[AnimViewer Spells findings — manual user QA]",
+    "",
+    `Captured at: ${new Date().toISOString()}`,
+    `Findings: ${spellReportFindings.length}`,
+    "",
+  ];
+  spellReportFindings.forEach((f, i) => {
+    lines.push(`## Finding ${i + 1} — ${spellReportLabelFor(f.issue)}`);
+    lines.push(`Slot: ${f.ctx.slotTitle}  (slotKey=${f.ctx.slotKey})`);
+    lines.push(`Spell: ${f.ctx.spellName} (id=${f.ctx.spellId}, source=${f.ctx.spellSource}, type=${f.ctx.spellType}, special=${f.ctx.spellSpecial})`);
+    lines.push(`Caster: ${f.ctx.casterName} (id=${f.ctx.casterId})`);
+    lines.push(`Expected file (per SPELLS.INI / caster INI): ${f.ctx.expectedAsset || "(none — slot unused for this spell)"}`);
+    lines.push(`Currently loaded: ${f.ctx.loadedAsset || "(empty)"}${f.ctx.frameCount ? ` (${f.ctx.frameCount} frames)` : ""}`);
+    if (f.note) lines.push(`User note: ${f.note}`);
+    lines.push("");
+  });
+  lines.push("---");
+  lines.push("ASSISTANT: please verify the SPELLS.INI / unit INI mapping for each finding above. Re-check CasterStartEffect / Projectile / TargetDoCastEffect / Sound / Icon fields. If a TGR has been renamed or moved, update the baker and re-run `python AnimViewer/tools/bake_spells_payload.py`.");
+  return lines.join("\n");
+}
+
+function spellReportRefreshModal() {
+  const ta = document.getElementById("spellReportText");
+  if (ta) ta.value = spellReportComposePrompt();
+}
+
+function spellReportOpenModal() {
+  const modal = document.getElementById("spellReportModal");
+  if (!modal) return;
+  spellReportRefreshModal();
+  modal.hidden = false;
+}
+
+function spellReportCloseModal() {
+  const modal = document.getElementById("spellReportModal");
+  if (modal) modal.hidden = true;
+}
+
+function spellReportAddFinding(issue) {
+  if (!spellReportTargetCtx) return;
+  let note = "";
+  if (issue === "custom") {
+    note = window.prompt("Add a custom note (one line):", "") || "";
+    if (!note) return;
+  }
+  spellReportFindings.push({
+    issue,
+    note,
+    ctx: spellReportTargetCtx,
+  });
+  spellReportHideMenu();
+  spellReportOpenModal();
+}
+
+function spellReportInstall() {
+  // Attach contextmenu listeners to slots + sound block.
+  document.querySelectorAll("#spellSlots .spell-slot").forEach(el => {
+    el.addEventListener("contextmenu", (e) => {
+      const key = el.getAttribute("data-slot") || "";
+      e.preventDefault();
+      spellReportShowMenu(e.clientX, e.clientY, spellReportSnapshotCtx(key));
+    });
+  });
+  // Sound-chain rows wire their own contextmenu inside
+  // spellRenderSoundChain() (they're rebuilt per-spell). Nothing to attach
+  // here at install time.
+  // Menu pick.
+  const menu = document.getElementById("spellReportMenu");
+  if (menu) {
+    menu.querySelectorAll("button[data-issue]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const issue = btn.getAttribute("data-issue");
+        spellReportAddFinding(issue);
+      });
+    });
+  }
+  // Hide menu on outside click / Esc.
+  document.addEventListener("click", (e) => {
+    const m = document.getElementById("spellReportMenu");
+    if (m && !m.hidden && !m.contains(e.target)) spellReportHideMenu();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { spellReportHideMenu(); spellReportCloseModal(); }
+  });
+  // Modal close + copy.
+  const closeBtn = document.getElementById("spellReportClose");
+  if (closeBtn) closeBtn.addEventListener("click", spellReportCloseModal);
+  const copyBtn = document.getElementById("spellReportCopy");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", async () => {
+      const ta = document.getElementById("spellReportText");
+      const status = document.getElementById("spellReportCopyStatus");
+      if (!ta) return;
+      try {
+        await navigator.clipboard.writeText(ta.value);
+        if (status) status.textContent = "✓ Copied. Paste into the assistant chat.";
+      } catch (err) {
+        if (status) status.textContent = `Copy failed: ${err.message}`;
+      }
+    });
+  }
 }
 
 function spellTick(now) {

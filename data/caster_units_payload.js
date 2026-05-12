@@ -22,7 +22,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Slow",
         "Vulnerability"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "ELITE_BATTLE_PRIEST_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -37,7 +39,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Fireball",
         "Mystic Shield"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_ADELLON_MAJERE_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -51,7 +55,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Summon Rhaksha"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "AMON_KOTH_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -66,7 +72,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "True Blessing",
         "Fireblast"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "WARMAGE_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -80,7 +88,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Mystic Shield"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_ASHAVIR_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -95,7 +105,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Fireball",
         "Ice Shield"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_AZURA_SHAHIN_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -109,7 +121,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Fireball"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BALTHASAR_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -124,7 +138,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Blessing",
         "Banish Shadow"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BATTLE_PRIEST_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -139,7 +155,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Armor of Light",
         "Shower of Light"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "ELITE_BATTLE_PRIEST_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -154,7 +172,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Protection",
         "Heal"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "PRIESTESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -169,7 +189,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Blessing",
         "Recovery"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BATTLE_PRIEST_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -184,7 +206,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Summon Shadeling Swarm",
         "Lightning"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "WARMAGE_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -199,7 +223,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Summon Elemental",
         "Mystic Shield"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "CYRUS_NAADEV_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -213,7 +239,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Earthshock"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "CEYAHDEV_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -227,7 +255,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Blessing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "DARIUS_JAVIDAN_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -242,7 +272,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Poison Cloud",
         "Unholy Armor"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BATTLE_PRIEST_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -257,7 +289,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Unholy Strength",
         "Life Leech"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "PRIESTESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -272,7 +306,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Protection",
         "Courage"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "DYLAN_GARWOOD_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -286,7 +322,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Earthburst"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "ELEMENTAL_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -301,7 +339,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Ice Armor",
         "Meteor"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "ELITE_SORCERESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -316,7 +356,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Mystic Immunity",
         "Magic Vulnerability"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SORCERESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -331,7 +373,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Berserker's Rage",
         "Terrify"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "ELITE_PRIESTESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -345,7 +389,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Dragon Fire"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "DRAGON_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -359,7 +405,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Webbing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "GIANT_SPIDER_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -373,7 +421,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Poison Sting"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "GIANT_WASP_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -388,7 +438,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Mystic Armor",
         "Shadow's Blessing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_HASANKO_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "UNIT",
@@ -403,7 +455,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Courage",
         "Heaven's Cage"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BATTLE_PRIEST_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -417,7 +471,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Fireball"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "HSS'RAK_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -431,7 +487,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Ice Drake Breath"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_ICE_DRAKE_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "UNIT",
@@ -446,7 +504,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Shields of Flame",
         "Mystic Barrier"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "ELITE_SORCERESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -460,7 +520,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Courage"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "JAMSHEED_AVISHAI_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -475,7 +537,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Immolation",
         "Blessing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_ROXANNA_JAVIDAN_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -490,7 +554,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Ice Shield",
         "Ice Storm"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "JENSINE_ILJARA_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -504,7 +570,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Blessing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "KENDRA_LANGSTON_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -518,7 +586,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Strong Chain Lightning"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "KHALDUNITE_ELEMENTAL_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -532,7 +602,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Chain Lightning"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "KHALDUNITE_ELEMENTAL_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -547,7 +619,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Shadow's Blessing",
         "Lethargy"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_LAZARUS_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "UNIT",
@@ -562,7 +636,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Summon Dead",
         "Dreadfire"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "WRAITH_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -576,7 +652,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Blessing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "DARIUS_JAVIDAN_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -591,7 +669,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Foul Miasma",
         "Summon Beasts"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "ELITE_WARMAGE_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -606,7 +686,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Summon Shadelings",
         "Mystic Shield"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_VASHTI_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -621,7 +703,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Summon Shadelings",
         "Mystic Shield"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_VASHTI_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -636,7 +720,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Heal",
         "Protection"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "NAAVA_DAISHAN_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -651,7 +737,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Summon Dead",
         "Lethargy"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "WARMAGE_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -666,7 +754,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Restoration",
         "Invigorate"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "ELITE_PRIESTESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -681,7 +771,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Lightning",
         "Mystic Shield"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "PRAXUS_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -696,7 +788,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Paralyze",
         "Life Leech"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BATTLE_PRIEST_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -710,7 +804,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Courage"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "QASIM_MAJERE_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -725,7 +821,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Protection",
         "Shower of Light"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_RAVID_SAKERI_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -740,7 +838,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Recovery",
         "Courage"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "LEILA_JAVIDAN_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -755,7 +855,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Blessing",
         "Lightning"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SADIRA_BAHHRUM_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -770,7 +872,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Protection",
         "Recovery"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SARAI_JAVIDAN_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -784,7 +888,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Unholy Strength"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SAR_LASHKAR_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -798,7 +904,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Shadow's Blessing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SAR_LASHKAR_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -813,7 +921,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Poison Cloud",
         "Shadow's Blessing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_SEBAK_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -828,7 +938,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Summon Shadelings",
         "Mystic Armor"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SELVANA_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -842,7 +954,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Summon Shadelings"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SHADOW_DEMON_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -856,7 +970,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Summon Shadelings"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SHADOW_DEMON_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -870,7 +986,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Summon Shadow Demons"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SHADOW_LORD_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -885,7 +1003,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Shadow's Blessing",
         "Shadowshock"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BATTLE_PRIEST_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -900,7 +1020,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Spirit Leech",
         "Shadow's Blessing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "PRIESTESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -914,7 +1036,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Cloud Of Fear"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SHAMAEL_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -929,7 +1053,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Horde Of The Dead",
         "Soul Leech"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_SHOHN_MAHT_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -944,7 +1070,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Summon Dead",
         "Life Leech"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_SHOHN_MAHT_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "UNIT",
@@ -958,7 +1086,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Poison Spit"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SLAAN_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -972,7 +1102,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Poison Spit"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SLAAN_CHAMPION_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -986,7 +1118,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Poison Spit"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SLAAN_WARRIOR_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1001,7 +1135,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Entangle",
         "Summon Wasps"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SLAAN_MYSTIC_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1016,7 +1152,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Poison Cloud",
         "Summon Slaan Horde"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SLAAN_MYSTIC_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1030,7 +1168,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Poison Spit"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SLAAN_WARRIOR_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1044,7 +1184,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Poison Spit"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SLAAN_CHAMPION_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1058,7 +1200,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Poison Spit"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SLAAN_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "HERO",
@@ -1072,7 +1216,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Poison Spit"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_SLYYS'STOK_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -1087,7 +1233,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Invigorate",
         "Heaven's Grip"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_SOFIYA_FAIRFAX_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "UNIT",
@@ -1102,7 +1250,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Ice Armor",
         "Arctic Blast"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "WARMAGE_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1117,7 +1267,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Ice Shield",
         "Ice Storm"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SORCERESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1131,7 +1283,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Drake Lightning"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "STORM_DRAKE_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -1146,7 +1300,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Storm Armor",
         "Chain Lightning"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "ELITE_WARMAGE_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1160,7 +1316,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Chain Lightning"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "KHALDUNITE_ELEMENTAL_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1175,7 +1333,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Mystic Shield",
         "Summon Elemental"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SORCERESS_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1189,7 +1349,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Dragon Fire"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "DRAGON_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -1203,7 +1365,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Courage"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "THAIN_FAROUK_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "UNIT",
@@ -1217,7 +1381,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Volley of Shadow"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "SIMURGH_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -1232,7 +1398,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Heal",
         "Blessing"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_THORA_MAESUN_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -1247,7 +1415,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Summon Shadelings",
         "Mystic Shield"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_VASHTI_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "HERO",
@@ -1261,7 +1431,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Shadowshock"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_VULGARI_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "UNIT",
@@ -1276,7 +1448,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Magic Vulnerability",
         "Conflagration"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "WARMAGE_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1291,7 +1465,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Fireball",
         "Immolation"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "WARMAGE_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1306,7 +1482,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Storm Shield",
         "Lightning"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "WARMAGE_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1321,7 +1499,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Darkfire Immolation",
         "Dreadfire"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "WRAITH_ICON.TGR",
+      "portraitSource": "Icon"
     },
     {
       "kind": "UNIT",
@@ -1335,7 +1515,9 @@ window.CASTER_UNITS_PAYLOAD = {
       "spells": [
         "Young Dragon Fire"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "DRAGON_PORTRAIT.TGR",
+      "portraitSource": "Portrait"
     },
     {
       "kind": "HERO",
@@ -1350,7 +1532,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Entangle",
         "Summon Wasps"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "BIG_YSS'TOK_PORTRAIT.TGR",
+      "portraitSource": "Portrait+BIG"
     },
     {
       "kind": "UNIT",
@@ -1365,7 +1549,9 @@ window.CASTER_UNITS_PAYLOAD = {
         "Wash of Pain",
         "Cloud Of Fear"
       ],
-      "hasCastAttack": true
+      "hasCastAttack": true,
+      "portraitTgr": "PRIESTESS_ICON.TGR",
+      "portraitSource": "Icon"
     }
   ]
 };
